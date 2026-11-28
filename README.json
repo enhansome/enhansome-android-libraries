@@ -19,7 +19,7 @@
             "open_issues": 119,
             "owner": "android-async-http",
             "repo": "android-async-http",
-            "stars": 10561,
+            "stars": 10562,
             "topics": [
               "android",
               "java"
@@ -40,10 +40,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T18:31:28Z",
-            "open_issues": 93,
+            "open_issues": 94,
             "owner": "AsyncHttpClient",
             "repo": "async-http-client",
-            "stars": 6397,
+            "stars": 6398,
             "topics": [
               "ahc",
               "async",
@@ -88,11 +88,11 @@
             "id": 5152285,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:46:50Z",
-            "open_issues": 130,
+            "last_commit": "2026-11-28T17:11:29Z",
+            "open_issues": 128,
             "owner": "lysine-dev",
             "repo": "okhttp",
-            "stars": 47122,
+            "stars": 47123,
             "topics": [
               "android",
               "graalvm",
@@ -114,11 +114,11 @@
             "id": 892275,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:48:23Z",
-            "open_issues": 148,
+            "last_commit": "2026-11-28T05:39:43Z",
+            "open_issues": 149,
             "owner": "lysine-dev",
             "repo": "retrofit",
-            "stars": 43946,
+            "stars": 43948,
             "topics": [
               "android",
               "java"
@@ -166,7 +166,7 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T08:56:57Z",
-            "open_issues": 698,
+            "open_issues": 697,
             "owner": "bumptech",
             "repo": "glide",
             "stars": 35001,
@@ -187,7 +187,7 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T08:56:57Z",
-            "open_issues": 698,
+            "open_issues": 697,
             "owner": "bumptech",
             "repo": "glide",
             "stars": 35001,
@@ -232,7 +232,7 @@
             "open_issues": 211,
             "owner": "square",
             "repo": "picasso",
-            "stars": 18751,
+            "stars": 18750,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:59.004Z"
@@ -253,7 +253,7 @@
             "open_issues": 459,
             "owner": "nostra13",
             "repo": "Android-Universal-Image-Loader",
-            "stars": 16785,
+            "stars": 16784,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:59.004Z"
@@ -274,7 +274,7 @@
             "open_issues": 266,
             "owner": "meta",
             "repo": "fresco",
-            "stars": 17164,
+            "stars": 17165,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:59.004Z"
@@ -295,7 +295,7 @@
             "open_issues": 266,
             "owner": "meta",
             "repo": "fresco",
-            "stars": 17164,
+            "stars": 17165,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:59.004Z"
@@ -390,7 +390,7 @@
             "open_issues": 370,
             "owner": "google",
             "repo": "dagger",
-            "stars": 17687,
+            "stars": 17688,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:59.004Z"
@@ -476,11 +476,11 @@
             "id": 2604249,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-26T23:28:44Z",
+            "last_commit": "2026-11-28T06:21:53Z",
             "open_issues": 1,
             "owner": "FasterXML",
             "repo": "jackson",
-            "stars": 9840,
+            "stars": 9841,
             "topics": [
               "hacktoberfest",
               "jackson",
@@ -852,7 +852,7 @@
             "open_issues": 149,
             "owner": "greenrobot",
             "repo": "EventBus",
-            "stars": 24671,
+            "stars": 24669,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:59.004Z"
@@ -944,7 +944,7 @@
             "id": 11495787,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:50:40Z",
+            "last_commit": "2026-11-28T05:42:39Z",
             "open_issues": 63,
             "owner": "JakeWharton",
             "repo": "timber",
@@ -1294,7 +1294,7 @@
                 "id": 7508411,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T15:53:24Z",
+                "last_commit": "2026-11-28T21:05:06Z",
                 "open_issues": 11,
                 "owner": "ReactiveX",
                 "repo": "RxJava",
@@ -1590,7 +1590,7 @@
             "open_issues": 30,
             "owner": "futurice",
             "repo": "android-best-practices",
-            "stars": 20395,
+            "stars": 20394,
             "topics": [
               "android",
               "android-development",
@@ -1829,10 +1829,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T18:15:32Z",
-            "open_issues": 245,
+            "open_issues": 246,
             "owner": "graphhopper",
             "repo": "graphhopper",
-            "stars": 6836,
+            "stars": 6839,
             "topics": [
               "astar",
               "dijkstra",
@@ -1864,7 +1864,7 @@
             "language": "Java",
             "license": "LGPL-3.0",
             "last_commit": "2026-11-17T09:16:37Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "mapsforge",
             "repo": "mapsforge",
             "stars": 1428,
@@ -1930,7 +1930,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:26:33.288Z",
+    "last_updated": "2026-11-28T23:39:13.322Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is an alphabetical list of libraries for Android development, the majority being actively maintained.",
